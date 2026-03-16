@@ -1,0 +1,32 @@
+routing:
+  frontend:
+    provider: ollama
+    model: llama3
+  backend:
+    provider: ollama
+    model: codellama
+  fast:
+    provider: ollama
+    model: llama3
+  debug:
+    provider: ollama
+    model: codellama
+  deploy:
+    provider: ollama
+    model: llama3
+  fallback:
+    provider: ollama
+    model: llama3
+  default:
+    provider: ollama
+    model: llama3
+
+providers:
+  ollama:
+    temperature: 0.3
+    num_predict: 4096
+
+system:
+  max_retries: 3
+  review_enabled: true
+  parallel_agents: true
